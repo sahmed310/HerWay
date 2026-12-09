@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#713b78">
+  <title>HerWay — Women-led travel knowledge</title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">H</span><span>HerWay<small>A Google Map for Women, Made by Women</small></span></a>
+    <nav><a href="#explore">Explore</a><a href="#about">About</a><button id="authNav" class="btn btn-light">Sign in</button></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EXPLORE WITH MORE CONTEXT</p>
+        <h1>Find places.<br><em>Hear women’s experiences.</em></h1>
+        <p>Discover restaurants and gathering places in Sylhet with practical place information and community-submitted experiences.</p>
+        <a class="btn btn-primary" href="#explore">Explore Sylhet <span>→</span></a>
+        <p class="hero-note">HerWay shares community information. It does not certify or guarantee that a place is safe.</p>
+      </div>
+      <div class="hero-art"><div class="art-circle">✿</div><div class="art-card"><span>HERWAY COMMUNITY</span><strong>Your experience<br>can help another woman.</strong><small>Discover · Contribute · Support</small></div></div>
+    </section>
+
+    <section class="notice"><strong>Important:</strong> Place information is sourced from public listings and may change. Safety-related details are marked “Not confirmed” until checked. Reviews are personal experiences, not guarantees.</section>
+
+    <section id="explore" class="section">
+      <div class="section-heading"><div><p class="eyebrow">START EXPLORING</p><h2>Sylhet places</h2><p class="muted">Browse the initial public-listing catalogue. Confirm details directly with each venue before visiting.</p></div><span id="placeCount" class="count-pill">Loading places…</span></div>
+      <div class="filters">
+        <input id="search" placeholder="Search restaurant, café or area…" aria-label="Search places">
+        <select id="category"><option value="">All categories</option><option>Restaurant</option><option>Cafe</option><option>Food court</option></select>
+        <select id="sort"><option value="name">Name A–Z</option><option value="reviews">Most reviews</option></select>
+      </div>
+      <div id="places" class="place-grid"><div class="loading">Loading HerWay places…</div></div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="eyebrow">WHY HERWAY?</p><h2>Useful context, not a safety promise.</h2>
+      <div class="about-grid">
+        <article><b>01</b><h3>Discover</h3><p>Find places and review practical details such as access, facilities and transport context.</p></article>
+        <article><b>02</b><h3>Share</h3><p>Eligible registered contributors can submit first-hand experiences for moderation.</p></article>
+        <article><b>03</b><h3>Improve</h3><p>Admins review reports and submissions before community reviews are published.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">H</span><span>HerWay<small>Metropolitan University · CSE Project</small></span></div><p>Prototype for educational demonstration. Not an emergency service or official safety authority.</p></footer>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel"><button class="close" id="closeModal" aria-label="Close">×</button><div id="modalBody"></div></div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+<script src="/public/app.js"></script>
+</body>
+</html>
